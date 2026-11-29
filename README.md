@@ -6,8 +6,10 @@ A mobile-first anniversary experience built with HTML, CSS, JavaScript, GitHub P
 - Mobile-first opening sequence: welcome → envelope → relationship code → galaxy.
 - Romantic code: `05122025` (the separators are visual only).
 - Six galaxy experiences are scaffolded. Personal content and the complete storybook are still to be added.
+- Memories now includes a mobile-first floating scrapbook with 25 sample placeholder cards, touch dragging, a Polaroid viewer, swipe navigation, and video-style placeholders.
 - Memories uses Supabase email/password authentication and persistent sessions.
-- Private media is loaded from the `private-memories` bucket using signed URLs.
+- If files are later added to the private `private-memories` bucket, the scrapbook can display supported images and videos using signed URLs.
+- Placeholder captions and dates are temporary; real captions and dates can be added when personal media is prepared.
 - No countdown is included in this development build. It will be added during final launch preparation.
 
 ## Publish with GitHub Pages
@@ -29,7 +31,7 @@ The `private-memories` bucket must remain private. The current project setup use
 
 ## Still to be added
 - The final romantic welcome message and personal letter text.
-- 20–30 private photos and approximately 5 short videos.
+- Replace the 25 scrapbook placeholders with 20–30 private photos and approximately 5 short videos.
 - Soundtrack song list and audio files.
 - Love-jar reasons.
 - Real timeline milestones and photos.
