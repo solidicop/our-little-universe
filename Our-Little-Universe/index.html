@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#160d2c">
+  <meta name="description" content="A little universe made just for you.">
+  <title>Our Little Universe 💜</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <div class="nebula nebula-one"></div><div class="nebula nebula-two"></div>
+    <div class="starfield" id="starfield"></div>
+  </div>
+
+  <main id="app">
+    <section class="screen active" id="welcome-screen" aria-label="Welcome">
+      <div class="welcome-content">
+        <div class="tiny-orbit" aria-hidden="true"><span></span><span></span></div>
+        <p class="eyebrow">A little something, made with love</p>
+        <h1>For my<br><em>favorite person.</em></h1>
+        <p class="welcome-copy">I made a little place for us.<br>Come see? 💜</p>
+        <button class="primary-button" id="open-envelope">Open your letter <span>✦</span></button>
+      </div>
+    </section>
+
+    <section class="screen" id="letter-screen" aria-label="A letter">
+      <div class="envelope-wrap">
+        <div class="envelope" id="envelope">
+          <div class="envelope-back"></div>
+          <div class="letter-paper">
+            <div class="wax-seal">♡</div>
+            <p class="handwritten">Hey, my favorite person...</p>
+            <p class="letter-small">I made something for you.<br>Open me? 💜</p>
+          </div>
+          <div class="envelope-flap"></div>
+          <div class="envelope-front"></div>
+        </div>
+      </div>
+      <p class="screen-hint" id="letter-hint">Tap the envelope to open it</p>
+      <button class="text-button hidden" id="letter-continue">Let's go <span>✧</span></button>
+    </section>
+
+    <section class="screen" id="code-screen" aria-label="Enter our code">
+      <div class="code-card">
+        <div class="code-sparkle">✦</div>
+        <p class="eyebrow">A little secret between us</p>
+        <h2>Enter our code</h2>
+        <p class="code-clue">Psst... think about our story 💌</p>
+        <div class="code-dots" id="code-dots" aria-label="Eight digit code">
+          <span></span><span></span><span></span><span></span>
+          <i>·</i>
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <div class="keypad" id="keypad">
+          <button data-digit="1">1</button><button data-digit="2">2</button><button data-digit="3">3</button>
+          <button data-digit="4">4</button><button data-digit="5">5</button><button data-digit="6">6</button>
+          <button data-digit="7">7</button><button data-digit="8">8</button><button data-digit="9">9</button>
+          <span></span><button data-digit="0">0</button><button data-action="delete" aria-label="Delete">⌫</button>
+        </div>
+        <p class="code-feedback" id="code-feedback" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="screen" id="welcome-message-screen">
+      <div class="welcome-content">
+        <div class="heart-glow">♡</div>
+        <p class="eyebrow">You found your way home</p>
+        <h1>Finallyyy!<br><em>I've been waiting for you 🥹</em></h1>
+        <p class="welcome-copy">Welcome to our little universe 💜</p>
+        <button class="primary-button" id="enter-universe">Enter our universe <span>✦</span></button>
+      </div>
+    </section>
+
+    <section class="screen galaxy-screen" id="galaxy-screen" aria-label="Our Little Universe">
+      <header class="galaxy-header">
+        <p class="eyebrow">A place that's ours</p>
+        <h2>Our Little Universe</h2>
+      </header>
+      <div class="galaxy-stage" id="galaxy-stage">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="center-stars"><span class="core-star">✦</span><span class="core-star second">✦</span></div>
+        <button class="experience-star star-memories" data-page="memories"><span>✦</span><small>Our Memories</small></button>
+        <button class="experience-star star-letter" data-page="letter"><span>✦</span><small>A Letter for You</small></button>
+        <button class="experience-star star-soundtrack" data-page="soundtrack"><span>✦</span><small>Our Soundtrack</small></button>
+        <button class="experience-star star-jar" data-page="jar"><span>✦</span><small>Why I Adore You</small></button>
+        <button class="experience-star star-story" data-page="timeline"><span>✦</span><small>Our Story</small></button>
+        <button class="experience-star star-final locked" data-page="storybook"><span>✧</span><small>The Final Star</small><b class="lock">⌑</b></button>
+      </div>
+      <p class="galaxy-footnote">Tap a star to discover what's inside</p>
+    </section>
+
+    <section class="screen experience-screen" id="experience-screen">
+      <button class="back-button" id="back-to-galaxy">← <span>Back to our universe</span></button>
+      <div id="experience-content"></div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/memories.js"></script>
+</body>
+</html>
