@@ -1,0 +1,38 @@
+/* Allow the full Love Jar experience to scroll on shorter phone screens. */
+.experience-screen:has(.love-jar-page){overflow-y:auto;overflow-x:hidden;align-items:stretch}
+.experience-screen:has(.love-jar-page) #experience-content{padding-bottom:24px}
+/* Experience 4 — the magical Love Jar */
+.love-jar-page{text-align:center;padding:0 2px 28px;overflow:hidden}
+.love-jar-page .page-intro{max-width:340px;margin:0 auto 8px}
+.love-jar-scene{height:300px;position:relative;display:flex;align-items:center;justify-content:center;flex-direction:column;margin:0 auto -2px;isolation:isolate}
+.jar-aura{position:absolute;width:250px;height:245px;border-radius:50%;background:radial-gradient(circle,#bd91ff48 0%,#8e61d326 44%,transparent 72%);filter:blur(12px);animation:jar-aura-pulse 4s ease-in-out infinite;z-index:-1}
+.jar-lid{position:absolute;top:43px;width:104px;height:24px;border-radius:8px 8px 5px 5px;background:linear-gradient(180deg,#e6d8ff,#a98bd5 55%,#8063ad);border:1px solid #f1e6ff99;box-shadow:0 5px 15px #08031166;z-index:4}
+.jar-lid span{position:absolute;left:12px;right:12px;top:5px;height:3px;border-radius:9px;background:#fff8}
+.jar-neck{position:absolute;top:63px;width:94px;height:22px;background:linear-gradient(90deg,#d9c8ff55,#fff9 48%,#b99ce855);border-left:2px solid #f2e8ff99;border-right:2px solid #f2e8ff99;z-index:2}
+.jar-body{position:absolute;top:76px;width:190px;height:185px;border:2px solid #eadfffaa;border-top:3px solid #fff9;border-radius:36px 36px 49px 49px;background:linear-gradient(105deg,#ffffff2c 0%,#d5baff20 18%,#b88eea42 48%,#ffffff17 72%,#c5a3f33b 100%);box-shadow:inset 12px 0 22px #fff2,inset -10px 0 22px #d9baff22,0 15px 42px #08031155,0 0 30px #c9a3ff33;overflow:hidden;z-index:3;backdrop-filter:blur(4px);transform-origin:50% 15%}
+.jar-body:before{content:"";position:absolute;inset:8px 12px 10px;border-radius:28px 28px 42px 42px;border:1px solid #fff3;pointer-events:none}
+.jar-note{position:absolute;display:grid;place-items:center;width:39px;height:27px;border-radius:4px;background:linear-gradient(145deg,#fff0ff,#cdb3f3);color:#8764b4;font:600 18px "Caveat",cursive;box-shadow:0 3px 9px #1b103044;transform:rotate(-12deg)}
+.jar-note.n1{left:19px;bottom:24px}.jar-note.n2{left:64px;bottom:20px;transform:rotate(12deg)}.jar-note.n3{right:17px;bottom:27px;transform:rotate(-6deg)}.jar-note.n4{left:30px;bottom:65px;transform:rotate(8deg)}.jar-note.n5{left:83px;bottom:60px;transform:rotate(-10deg)}.jar-note.n6{right:22px;bottom:72px;transform:rotate(14deg)}.jar-note.n7{left:52px;bottom:105px;transform:rotate(-2deg)}.jar-note.n8{right:42px;bottom:112px;transform:rotate(9deg)}
+.jar-glint{position:absolute;top:20px;left:20px;width:10px;height:92px;border-radius:50%;background:#fff5;filter:blur(4px);transform:rotate(9deg)}
+.jar-base-glow{position:absolute;bottom:18px;width:190px;height:22px;border-radius:50%;background:#c9a4ff55;filter:blur(15px);z-index:1}
+.jar-handwritten{font:600 31px "Caveat",cursive;color:#f5dcff;text-shadow:0 0 18px #d7aaff99;margin:0 0 2px;transform:rotate(-3deg)}
+.jar-instruction{font-size:12px;color:#cdbfe0;margin:2px 0 15px}
+.jar-shake-button{min-width:190px}
+.jar-shake-button:disabled{opacity:.8}
+.jar-count{font-size:10px;letter-spacing:.06em;color:#ad9bc9;margin:14px 0 4px}
+.jar-note-stage{min-height:12px;width:100%;display:grid;place-items:center;padding:12px 0 0}
+.jar-folded-note{position:relative;width:min(78%,280px);min-height:112px;border:1px solid #fff9;border-radius:5px;background:linear-gradient(145deg,#fff8ff,#e7d7ff);color:#71568e;box-shadow:0 15px 35px #09041477;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;transform:rotate(-2deg);animation:note-float-in .55s cubic-bezier(.2,.8,.2,1) both}
+.jar-folded-note:before,.jar-folded-note:after{content:"";position:absolute;left:0;right:0;height:1px;background:#a98acb55}
+.jar-folded-note:before{top:13px}.jar-folded-note:after{bottom:13px}
+.folded-note-sparkle{font-size:20px;color:#a17bc9}.folded-note-heart{font-size:23px;color:#c58acb}.folded-note-hint{font:600 23px "Caveat",cursive}.folded-note-tap{font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:#9c83b6}
+.jar-revealed-note{width:min(88%,340px);min-height:185px;padding:25px 22px 16px;background:linear-gradient(145deg,#fffaff,#f0e4ff);color:#604c78;border-radius:5px;box-shadow:0 18px 42px #08031177;transform:rotate(1deg);animation:note-float-in .45s ease both;position:relative}
+.jar-revealed-note:before{content:"";position:absolute;inset:8px;border:1px solid #cdb8e5;border-radius:2px;pointer-events:none}
+.revealed-note-top{font:600 9px "DM Sans",sans-serif;letter-spacing:.14em;color:#9a7db7;margin-bottom:18px}
+.revealed-note-text{font:600 25px/1.3 "Caveat",cursive;white-space:pre-wrap;overflow-wrap:anywhere;margin:0 auto;position:relative;z-index:1}
+.revealed-note-heart{font-size:20px;color:#bd8bc9;margin:12px 0 0}
+.jar-return-button{position:relative;z-index:1;font-size:12px;color:#8566a4;margin-top:4px}
+.jar-body.is-shaking{animation:jar-shake .7s ease}
+@keyframes jar-shake{0%,100%{transform:rotate(0)}15%{transform:rotate(-8deg)}30%{transform:rotate(8deg)}45%{transform:rotate(-7deg)}60%{transform:rotate(6deg)}75%{transform:rotate(-3deg)}}
+@keyframes jar-aura-pulse{0%,100%{opacity:.65;transform:scale(.94)}50%{opacity:1;transform:scale(1.08)}}
+@keyframes note-float-in{from{opacity:0;transform:translateY(18px) rotate(-6deg) scale(.94)}to{opacity:1;transform:translateY(0) rotate(-2deg) scale(1)}}
+@media(prefers-reduced-motion:reduce){.jar-aura,.jar-body.is-shaking,.jar-folded-note,.jar-revealed-note{animation:none!important}}
