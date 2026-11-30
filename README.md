@@ -37,3 +37,9 @@ The `private-memories` bucket must remain private. The current project setup use
 - Real timeline milestones and photos.
 - Full approved 24-chapter story, epilogue and chapter illustrations.
 - Countdown for 5 December 2026 at midnight Beirut time, added only after testing.
+
+
+## Build 03 — Polaroid viewer fix
+- Fixed the experience-screen entrance animation so it does not trap the fixed photo viewer inside the scrolling screen.
+- Raised the Polaroid content above the viewer backdrop.
+- No changes to Supabase configuration, authentication, storage policies, or the scrapbook data flow.
